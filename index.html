@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PortfolioCraft — Build your professional developer portfolio in minutes with beautiful templates, live preview, and full customization." />
+  <title>PortfolioCraft — Build Your Professional Portfolio in Minutes</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-orb"></div>
+      <div class="loader-text">PortfolioCraft</div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div id="scrollProgress" class="scroll-progress"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top glass-nav" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#home">
+        <span class="brand-logo"><i class="bi bi-stars"></i></span>
+        <span>Portfolio<span class="text-gradient">Craft</span></span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <i class="bi bi-list fs-2"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#how">How it works</a></li>
+          <li class="nav-item"><a class="nav-link" href="#screens">Templates</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item ms-lg-2">
+            <button id="themeToggle" class="btn btn-icon glass-btn" aria-label="Toggle theme"><i class="bi bi-moon-stars"></i></button>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary btn-gradient" href="builder.html"><i class="bi bi-magic me-1"></i> Start Building</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero position-relative overflow-hidden">
+    <div class="hero-bg"></div>
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="hero-orb orb-3"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center g-5 min-vh-100 py-5">
+        <div class="col-lg-6">
+          <span class="badge glass-badge mb-3"><span class="pulse-dot"></span> New — 4 premium templates</span>
+          <h1 class="hero-title display-3 fw-bold lh-1">
+            Build Your <span class="text-gradient">Professional Portfolio</span> in Minutes.
+          </h1>
+          <p class="lead mt-4 hero-sub">
+            PortfolioCraft is a beautiful no-code portfolio generator for developers, designers, and creators.
+            Fill a form, watch it come alive, and ship a portfolio you're proud of.
+          </p>
+          <div class="hero-cta d-flex flex-wrap gap-3 mt-4">
+            <a href="builder.html" class="btn btn-primary btn-lg btn-gradient"><i class="bi bi-rocket-takeoff me-2"></i>Start Building Free</a>
+            <a href="#screens" class="btn btn-lg glass-btn"><i class="bi bi-play-circle me-2"></i>See Templates</a>
+          </div>
+          <div class="hero-stats d-flex gap-4 mt-5 flex-wrap">
+            <div><div class="stat-num" data-count="12000">0</div><div class="stat-label">Portfolios built</div></div>
+            <div><div class="stat-num" data-count="4">0</div><div class="stat-label">Premium templates</div></div>
+            <div><div class="stat-num" data-count="98">0</div><div class="stat-label">Satisfaction %</div></div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-mock glass-card p-3">
+            <div class="mock-toolbar">
+              <span></span><span></span><span></span>
+              <div class="mock-url">portfoliocraft.app/you</div>
+            </div>
+            <div class="mock-body">
+              <div class="mock-hero">
+                <div class="mock-avatar"></div>
+                <div class="mock-lines">
+                  <div class="ln w-75"></div>
+                  <div class="ln w-50"></div>
+                  <div class="ln w-100"></div>
+                </div>
+              </div>
+              <div class="mock-grid">
+                <div class="mock-card"></div>
+                <div class="mock-card"></div>
+                <div class="mock-card"></div>
+                <div class="mock-card"></div>
+              </div>
+              <div class="mock-typing"><span id="typewriter"></span><span class="caret">|</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Features -->
+  <section id="features" class="section">
+    <div class="container">
+      <div class="section-head text-center mb-5" data-reveal>
+        <span class="eyebrow">Features</span>
+        <h2 class="display-5 fw-bold">Everything you need to <span class="text-gradient">stand out</span></h2>
+        <p class="text-muted-2 mx-auto" style="max-width:640px">A polished toolkit crafted for developers who care about the details.</p>
+      </div>
+      <div class="row g-4">
+        <!-- 6 features -->
+        <div class="col-md-6 col-lg-4" data-reveal><div class="feature glass-card h-100">
+          <div class="feature-icon"><i class="bi bi-eye"></i></div>
+          <h5>Live Preview</h5>
+          <p>See your portfolio update in real time as you type — no refresh, no waiting.</p>
+        </div></div>
+        <div class="col-md-6 col-lg-4" data-reveal><div class="feature glass-card h-100">
+          <div class="feature-icon"><i class="bi bi-palette2"></i></div>
+          <h5>4 Premium Templates</h5>
+          <p>Modern Dark, Minimal White, Glassmorphism, and Gradient — all pixel-perfect.</p>
+        </div></div>
+        <div class="col-md-6 col-lg-4" data-reveal><div class="feature glass-card h-100">
+          <div class="feature-icon"><i class="bi bi-sliders2"></i></div>
+          <h5>Deep Customization</h5>
+          <p>Colors, fonts, spacing, radius, cards, and layout — tune every pixel.</p>
+        </div></div>
+        <div class="col-md-6 col-lg-4" data-reveal><div class="feature glass-card h-100">
+          <div class="feature-icon"><i class="bi bi-cloud-arrow-down"></i></div>
+          <h5>Auto Save</h5>
+          <p>Your work is safely stored in your browser. Come back any time and continue.</p>
+        </div></div>
+        <div class="col-md-6 col-lg-4" data-reveal><div class="feature glass-card h-100">
+          <div class="feature-icon"><i class="bi bi-phone"></i></div>
+          <h5>Fully Responsive</h5>
+          <p>Looks stunning on mobile, tablet, laptop and 4K displays out of the box.</p>
+        </div></div>
+        <div class="col-md-6 col-lg-4" data-reveal><div class="feature glass-card h-100">
+          <div class="feature-icon"><i class="bi bi-lightning-charge"></i></div>
+          <h5>GSAP Animations</h5>
+          <p>Buttery interactions and scroll reveals that feel like a premium SaaS product.</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how" class="section section-alt">
+    <div class="container">
+      <div class="section-head text-center mb-5" data-reveal>
+        <span class="eyebrow">How it works</span>
+        <h2 class="display-5 fw-bold">Launch in <span class="text-gradient">3 steps</span></h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4" data-reveal>
+          <div class="step glass-card h-100 text-center">
+            <div class="step-num">01</div>
+            <h5>Fill your details</h5>
+            <p>Add your bio, skills, projects, experience and more via a friendly form.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal>
+          <div class="step glass-card h-100 text-center">
+            <div class="step-num">02</div>
+            <h5>Pick a template</h5>
+            <p>Preview all four templates instantly — dark, minimal, glass, gradient.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal>
+          <div class="step glass-card h-100 text-center">
+            <div class="step-num">03</div>
+            <h5>Ship it</h5>
+            <p>Print, share the mock link, or take a screenshot — your portfolio is ready.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots / Templates -->
+  <section id="screens" class="section">
+    <div class="container">
+      <div class="section-head text-center mb-5" data-reveal>
+        <span class="eyebrow">Templates</span>
+        <h2 class="display-5 fw-bold">Four beautiful <span class="text-gradient">starting points</span></h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3" data-reveal><div class="tpl-card glass-card"><div class="tpl-preview tpl-dark"><span>Modern Dark</span></div><h6 class="mt-3 mb-0">Modern Dark</h6><small class="text-muted-2">High contrast, focused</small></div></div>
+        <div class="col-md-6 col-lg-3" data-reveal><div class="tpl-card glass-card"><div class="tpl-preview tpl-white"><span>Minimal White</span></div><h6 class="mt-3 mb-0">Minimal White</h6><small class="text-muted-2">Editorial, clean</small></div></div>
+        <div class="col-md-6 col-lg-3" data-reveal><div class="tpl-card glass-card"><div class="tpl-preview tpl-glass"><span>Glassmorphism</span></div><h6 class="mt-3 mb-0">Glassmorphism</h6><small class="text-muted-2">Frosted, modern</small></div></div>
+        <div class="col-md-6 col-lg-3" data-reveal><div class="tpl-card glass-card"><div class="tpl-preview tpl-gradient"><span>Gradient</span></div><h6 class="mt-3 mb-0">Gradient</h6><small class="text-muted-2">Bold, energetic</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="section section-alt">
+    <div class="container">
+      <div class="section-head text-center mb-5" data-reveal>
+        <span class="eyebrow">Loved by builders</span>
+        <h2 class="display-5 fw-bold">What our users <span class="text-gradient">say</span></h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4" data-reveal><div class="quote glass-card h-100">
+          <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <p>"PortfolioCraft made my portfolio look like a $5k design in 20 minutes."</p>
+          <div class="who"><div class="avatar" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)">A</div><div><strong>Aisha K.</strong><small class="d-block text-muted-2">Frontend Engineer</small></div></div>
+        </div></div>
+        <div class="col-md-4" data-reveal><div class="quote glass-card h-100">
+          <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <p>"The live preview and customization panel are genuinely delightful."</p>
+          <div class="who"><div class="avatar" style="background:linear-gradient(135deg,#f472b6,#f59e0b)">M</div><div><strong>Marco D.</strong><small class="d-block text-muted-2">UI Designer</small></div></div>
+        </div></div>
+        <div class="col-md-4" data-reveal><div class="quote glass-card h-100">
+          <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <p>"I landed two freelance clients the week I published my portfolio."</p>
+          <div class="who"><div class="avatar" style="background:linear-gradient(135deg,#22c55e,#06b6d4)">S</div><div><strong>Sana R.</strong><small class="d-block text-muted-2">Full-Stack Dev</small></div></div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="section-head text-center mb-5" data-reveal>
+        <span class="eyebrow">FAQ</span>
+        <h2 class="display-5 fw-bold">Questions? <span class="text-gradient">Answered.</span></h2>
+      </div>
+      <div class="accordion glass-card p-2" id="faqAcc">
+        <div class="accordion-item bg-transparent border-0">
+          <h2 class="accordion-header"><button class="accordion-button collapsed bg-transparent" data-bs-toggle="collapse" data-bs-target="#f1">Is PortfolioCraft really free?</button></h2>
+          <div id="f1" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Yes — 100% free. Everything runs locally in your browser.</div></div>
+        </div>
+        <div class="accordion-item bg-transparent border-0">
+          <h2 class="accordion-header"><button class="accordion-button collapsed bg-transparent" data-bs-toggle="collapse" data-bs-target="#f2">Where is my data stored?</button></h2>
+          <div id="f2" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Only in your browser via LocalStorage. Nothing is sent to a server.</div></div>
+        </div>
+        <div class="accordion-item bg-transparent border-0">
+          <h2 class="accordion-header"><button class="accordion-button collapsed bg-transparent" data-bs-toggle="collapse" data-bs-target="#f3">Can I switch templates without losing data?</button></h2>
+          <div id="f3" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Absolutely — your content stays the same while the design updates instantly.</div></div>
+        </div>
+        <div class="accordion-item bg-transparent border-0">
+          <h2 class="accordion-header"><button class="accordion-button collapsed bg-transparent" data-bs-toggle="collapse" data-bs-target="#f4">Can I print or export my portfolio?</button></h2>
+          <div id="f4" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Yes — use the Print button inside the builder for a clean PDF-ready view.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta glass-card text-center p-5" data-reveal>
+        <h2 class="display-5 fw-bold">Ready to <span class="text-gradient">launch your portfolio?</span></h2>
+        <p class="text-muted-2 mb-4">Join thousands of developers building beautiful portfolios with PortfolioCraft.</p>
+        <a href="builder.html" class="btn btn-lg btn-primary btn-gradient"><i class="bi bi-magic me-2"></i>Start Building — It's Free</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-2"><span class="brand-logo"><i class="bi bi-stars"></i></span><strong>PortfolioCraft</strong></div>
+          <p class="text-muted-2">Build your professional portfolio in minutes. Free forever.</p>
+        </div>
+        <div class="col-6 col-lg-2"><h6>Product</h6>
+          <a href="#features">Features</a><a href="#screens">Templates</a><a href="builder.html">Builder</a>
+        </div>
+        <div class="col-6 col-lg-2"><h6>Company</h6>
+          <a href="#testimonials">Reviews</a><a href="#faq">FAQ</a><a href="#">Contact</a>
+        </div>
+        <div class="col-lg-4"><h6>Stay in the loop</h6>
+          <form class="d-flex gap-2 mt-2" onsubmit="event.preventDefault(); window.pc?.toast?.('You are subscribed!')">
+            <input type="email" required class="form-control glass-input" placeholder="you@domain.com" />
+            <button class="btn btn-gradient">Join</button>
+          </form>
+        </div>
+      </div>
+      <hr class="my-4" />
+      <div class="d-flex flex-wrap justify-content-between gap-2 small text-muted-2">
+        <span>© <span id="year"></span> PortfolioCraft. Crafted with ♥ and GSAP.</span>
+        <span>Built with HTML · CSS · Bootstrap 5 · Vanilla JS · GSAP</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="toTop" class="to-top glass-btn" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+  <div id="toast" class="toast-note"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/landing.js"></script>
+</body>
+</html>

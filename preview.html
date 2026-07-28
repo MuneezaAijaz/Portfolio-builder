@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio — PortfolioCraft</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/preview.css" />
+  <style>
+    body { margin: 0; background:#0b0d17; }
+    .preview-standalone { min-height: 100vh; }
+    .empty-state { color:#fff; text-align:center; padding: 120px 20px; font-family: 'Inter', sans-serif; }
+    .empty-state a { color:#7c5cff; }
+  </style>
+</head>
+<body>
+  <div id="standalonePreview" class="preview-standalone live-preview" data-template="modern-dark"></div>
+  <div id="emptyState" class="empty-state" style="display:none">
+    <h2>No portfolio data yet</h2>
+    <p>Head back to the <a href="builder.html">builder</a> to create your portfolio.</p>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="assets/js/preview.js"></script>
+  <script>
+    (function(){
+      const raw = localStorage.getItem('pc-data');
+      const cust = JSON.parse(localStorage.getItem('pc-custom') || '{}');
+      if (!raw) { document.getElementById('standalonePreview').style.display='none'; document.getElementById('emptyState').style.display='block'; return; }
+      const data = JSON.parse(raw);
+      const root = document.getElementById('standalonePreview');
+      window.PC_Preview.applyCustomization(root, cust);
+      window.PC_Preview.render(root, data, cust.template || 'modern-dark');
+    })();
+  </script>
+</body>
+</html>
